@@ -1,0 +1,70 @@
+
+            body{
+                background-image: url(istockphoto-1420678518-612x612.jpg);
+                background-repeat: no-repeat;
+                background-size: 1450px;
+                color: whitesmoke;
+            }
+            ul{
+                display: flex;
+                list-style-type: none;
+                justify-content: space-evenly;
+            }
+            .para{
+                text-align: center;
+                font-size: x-large;
+            }
+            .par{
+                text-align: center;
+            font-family: Arial, sans-serif;
+            }
+            .buttons{
+                text-align: center;
+            
+            }
+            .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 30vh;
+      
+    }
+
+    table {
+      text-align: center;
+      border-collapse: collapse;
+      
+    }
+
+    th, td {
+      padding: 20px 30px;
+      font-size: 18px;
+      color: whitesmoke;
+    }
+
+    th {
+      font-size: 32px;
+      color: whitesmoke;
+    }
+
+    td {
+      font-weight: bold;
+color: whitesmoke;
+    }
+    .quote-btn{
+        background-color: orangered;
+        border: none; 
+        padding: 12px 25px;
+      font-weight: bold;
+    }
+  
+.project-btn{
+    background-color: rgb(253, 252, 251);
+    border: none; 
+    padding: 12px 25px;
+      font-weight: bold;
+}
+
+
+
+        
